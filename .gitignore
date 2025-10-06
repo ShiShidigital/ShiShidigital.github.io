@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.idea/ # Wenn du PyCharm oder eine andere JetBrains IDE nutzt
+.vscode/ # Wenn du VS Code nutzt
+
+# Pelican
+output/
