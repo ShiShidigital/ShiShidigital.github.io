@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>Shis DevBlog - Shi</title><link href="https://ShiShidigital.github.io/" rel="alternate"/><link href="https://ShiShidigital.github.io/feeds/shi.atom.xml" rel="self"/><id>https://ShiShidigital.github.io/</id><updated>2025-10-06T15:00:00+02:00</updated><subtitle>Software Entwicklung und mehr...</subtitle><entry><title>Mein erster Blogbeitrag</title><link href="https://ShiShidigital.github.io/mein-erster-blogbeitrag.html" rel="alternate"/><published>2025-10-06T15:00:00+02:00</published><updated>2025-10-06T15:00:00+02:00</updated><author><name>Shi</name></author><id>tag:shishidigital.github.io,2025-10-06:/mein-erster-blogbeitrag.html</id><summary type="html">&lt;p&gt;Dies ist mein erster Beitrag auf meinem neuen Developer Blog, der mit Pelican und GitHub Pages erstellt wird.&lt;/p&gt;</summary><content type="html">&lt;p&gt;Hallo Welt!&lt;/p&gt;
+&lt;p&gt;Willkommen auf meinem neuen DevBlog! Ich möchte hier meine Gedanken und Projekte teilen, während ich daran arbeite 
+eine bessere Programmiererin zu werden.&lt;/p&gt;
+&lt;h3&gt;Was werde ich hier veröffentlichen?&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Tutorials&lt;/strong&gt;: Anleitungen zu Themen, die mich interessieren.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Projekt-Updates&lt;/strong&gt;: Fortschritte und Herausforderungen bei meinen persönlichen Projekten.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Erkentnisse und Geistesblitze&lt;/strong&gt;: Diese Ideen die einem manchmal im Kopf sitzen.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Lernerfolge&lt;/strong&gt;: Auch aus unfertigen Projekten lernt man Dinge, die später nützlich sein können.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Meinungen&lt;/strong&gt;: Ein persönlicher Blog spiegelt natürlich auch die Meinung der Autorin wieder.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Ich möchte das diese Seite eine nützliche Ressource oder zumindest ein netter Zeitvertreib für meine Leser und Leserinnen sein kann.&lt;/p&gt;
+&lt;p&gt;Wenn dich mein Blog interessiert, dann vergesse nicht, die Seite unter Favoriten zu speichern, damit du später wieder hier her findest.&lt;/p&gt;</content><category term="Development"/><category term="Pelican"/><category term="GitHub Pages"/><category term="Tutorial"/></entry></feed>
